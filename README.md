@@ -2,37 +2,37 @@
 
 # 📚 CodeConnect
 
-Curso da [Alura](https://www.alura.com.br) sobre **JavaScript: entendendo Promises e async/await**.  
-Este projeto explora conceitos fundamentais de programação assíncrona em JavaScript, aplicados em um site simples que conecta código e aprendizado.
+This project was developed as part of the [Alura](https://www.alura.com.br) course **JavaScript: Understanding Promises and async/await**.  
+It explores key concepts of asynchronous programming in JavaScript, applied to a simple website designed to connect code and learning.
 
-🔗 [Demo do projeto](https://isaercole.github.io/CodeConnect/)
-
----
-
-## 🚀 Tecnologias utilizadas
-- **HTML5** para estruturação
-- **CSS3** para estilização
-- **JavaScript (ES6+)** para lógica e manipulação assíncrona
+🔗 [Live Demo](https://isaercole.github.io/CodeConnect/)
 
 ---
 
-## 📂 Estrutura do projeto
-- `index.html` → Página principal
-- `styles.css` → Estilos do site
-- `scripts.js` → Lógica em JavaScript (Promises e async/await)
-- `img/` → Imagens utilizadas no projeto
+## 🚀 Technologies
+- **HTML5** → Structure and markup  
+- **CSS3** → Styling and layout  
+- **JavaScript (ES6+)** → Logic and asynchronous handling  
 
 ---
 
-## 🧩 Funcionalidades
-- Demonstração prática de **Promises** em JavaScript
-- Uso de **async/await** para simplificar código assíncrono
-- Exemplo de integração com APIs simuladas
-- Interface simples e didática para estudo
+## 📂 Project Structure
+- `index.html` → Main page  
+- `styles.css` → Site styles  
+- `scripts.js` → JavaScript logic (Promises and async/await)  
+- `img/` → Project images  
 
 ---
 
-## ▶️ Como executar
-1. Clone este repositório:
+## 🧩 Features
+- Practical demonstration of **Promises** in JavaScript  
+- Implementation of **async/await** for cleaner asynchronous code  
+- Example integration with simulated APIs  
+- Simple, educational interface for study and practice  
+
+---
+
+## ▶️ Getting Started
+1. Clone this repository:
    ```bash
    git clone https://github.com/IsaErcole/CodeConnect.git
